@@ -19,9 +19,16 @@
 
 // console.log({john})
 
-const getPokemonById = require('./js-foundation/06-promises');
+// const getPokemonById = require('./js-foundation/06-promises');
 
-getPokemonById(4)
-    .then((pokemon)=> console.log({pokemon}))
-    .catch((err)=>console.log('Por favor intente de nuevo'))
-    .then((pokemon)=>pokemon.name);
+// getPokemonById(4)
+//     .then((pokemon)=> console.log({pokemon}))
+//     .catch((err)=>console.log('Por favor intente de nuevo'))
+//     .finally(()=>console.log('Proceso terminado'));
+
+const {buildLogger}= require('./plugins/index')
+
+const logger=buildLogger('app');
+
+logger.log('Hola Mundo')
+logger.error('Esto es un error')

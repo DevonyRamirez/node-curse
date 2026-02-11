@@ -1,4 +1,4 @@
-const { http } = require('../plugins');
+const { http } = require('../plugins/http-client.plugin');
 
 const getPokemonById = async( id ) => {
   const url = `https://pokeapi.co/api/v2/pokemon/${ id }`;
@@ -45,4 +45,4 @@ const getPokemonById = async( id ) => {
 //     // .then((pokemon)=>pokemon.name);
 // }
 
-// module.exports = getPokemonById;
+ module.exports = getPokemonById;
